@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1673
+slug  : the-spacing-effect
+seal  : cb0228919a6c7c67770dbce8bca376169b2810d22bcb0ff4cb11086ee8c2d04c
+prev  : 178395a03530bf6a0491cf1cebbcf11f55c702b050282fb092ec18fe1f452aff
+link  : 99a5809b761dff7b5b187ef593b144dc71bc6a76a0e944293fe24b81e27659d4
+head  : 74e4b13ad324a9518bcda28090a9f79949222cebdfbf4e3821af41a8b00a88bf
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
